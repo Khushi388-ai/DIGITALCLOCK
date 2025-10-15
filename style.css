@@ -1,0 +1,36 @@
+body {
+     background-color:#212121;
+     color:aqua;
+}
+.center{
+    display:flex;
+    height:100vh;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-family:'Poppins',sans-serif;
+}
+#clock {
+  background-color: white;
+  color: #00838f;
+  font-size: 48px;
+  padding: 20px 40px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  letter-spacing: 2px;
+  min-width: 250px;
+  text-align: center;
+}
+#banner {
+  background-color: #00838f;
+  color: white;
+  padding: 15px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  font-size: 24px;
+  margin-bottom: 30px;
+}
+#banner span {
+  font-weight: 600;
+  letter-spacing: 1px;
+}
